@@ -1,0 +1,145 @@
+
+body {
+
+    padding-top: 100px;
+    font-family: 'Poppins', sans-serif;
+    font-family: sans-serif;
+    background-color: rgb(54, 73, 62);
+}
+
+
+.imagens-raft {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+a:hover {
+    color: rgb(3, 248, 64);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+img:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    img {
+        width: 100%;
+    }
+}
+
+.imagens-raft img {
+
+    width: 40%;
+    height: auto;
+
+    border-radius: 10px;
+}
+
+.imagens-kart {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.imagens-kart img {
+
+    width: 500%;
+    height: auto;
+
+    border-radius: 10px;
+}
+
+header {
+    
+    border-radius: 22px;
+    background-image: url('/Main/assets/img/1.jpg');
+    background-size: cover;
+    /* Ajusta a imagem para cobrir o header */
+    background-position: center;
+    /* Centraliza a imagem */
+    background-repeat: no-repeat;
+    /* Evita que a imagem se repita */
+    height: 300px;
+    /* Defina uma altura para garantir visualização */
+
+
+    display: flex;
+    justify-content: center;
+    font-size: large;
+    font-style: italic;
+   
+}
+
+h2 {
+    background-color: rgb(12, 100, 39);
+    border-radius: 22px;
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+
+h3 {
+    background-color: rgb(12, 100, 39);
+    border-radius: 22px;
+    color: black;
+    display: flex;
+    justify-content: center;
+}
+
+a {
+    background-color: rgb(12, 100, 39);
+    border-radius: 22px;
+    font-family: sans-serif;
+    font-size: larger;
+    color: black;
+
+    justify-content: center;
+
+
+}
+
+h1 {
+    background-color: rgb(13, 65, 33);
+    border-radius: 22px;
+    color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+}
+
+p {
+    border-radius: 22px;
+    background-color: rgb(22, 90, 33);
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    font-size: large;
+
+
+}
+
+
+img {
+    max-width: 22%;
+}
+
+footer {
+
+    color: aliceblue;
+    border-radius: 22px;
+    background-color: black;
+
+}
